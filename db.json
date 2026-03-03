@@ -48,6 +48,6 @@
       "pricePerDay": "150000",
       "status": "Available"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
+
 }
