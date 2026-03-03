@@ -1,0 +1,53 @@
+{
+  "cars": [
+    {
+      "id": "95a5",
+      "brand": "bmw ",
+      "model": "c clas",
+      "year": "2026",
+      "pricePerDay": "15000",
+      "status": "Available"
+    },
+    {
+      "id": "8465",
+      "brand": "audi",
+      "model": "awwc",
+      "year": "2025",
+      "pricePerDay": "89999",
+      "status": "Available"
+    },
+    {
+      "id": "9c2c",
+      "brand": "Bmw ",
+      "model": "c class",
+      "year": "2025",
+      "pricePerDay": "10000",
+      "status": "Available"
+    },
+    {
+      "id": "0675",
+      "brand": "bmw 8",
+      "model": "A class",
+      "year": "2025",
+      "pricePerDay": "150000",
+      "status": "Available"
+    },
+    {
+      "id": "ba7a",
+      "brand": "Bmw ",
+      "model": "mini",
+      "year": "2021",
+      "pricePerDay": "50000",
+      "status": "Available"
+    },
+    {
+      "id": "e02f",
+      "brand": "Benz L",
+      "model": "l series",
+      "year": "2025",
+      "pricePerDay": "150000",
+      "status": "Available"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
